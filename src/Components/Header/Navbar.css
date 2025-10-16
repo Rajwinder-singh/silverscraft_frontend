@@ -26,6 +26,7 @@
 
 .logoContainer img {
   background: none !important;
+  height: 50px;
 }
 
 .linkContainer ul {

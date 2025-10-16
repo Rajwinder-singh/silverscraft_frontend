@@ -1,0 +1,126 @@
+.categories-section {
+    padding: 1rem 2%;
+    background: #fff;
+    text-align: center;
+}
+
+.section-title {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 2.5rem;
+}
+
+/* Scrollable row */
+.categories-scroll {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 1rem;
+  justify-content: center;
+}
+
+.categories-scroll::-webkit-scrollbar {
+  display: none; /* hide scrollbar for clean look */
+}
+
+.category-card {
+  flex: 0 0 auto;
+  scroll-snap-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 140px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+}
+
+.category-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-bottom: 0.8rem;
+  transition: box-shadow 0.3s ease;
+}
+
+.category-card:hover .category-image {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.category-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.category-card:hover .category-image img {
+  transform: scale(1.08);
+}
+
+.category-card p {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .categories-section {
+    padding: 3rem 5%;
+  }
+
+  .category-card {
+    width: 120px;
+  }
+
+  .category-image {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+@media (max-width: 768px) {
+  .categories-scroll {
+    justify-content: flex-start;
+  }
+
+  .category-card {
+    width: 110px;
+  }
+
+  .category-image {
+    width: 90px;
+    height: 90px;
+  }
+
+  .category-card p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .category-card {
+    width: 95px;
+  }
+
+  .category-image {
+    width: 80px;
+    height: 80px;
+  }
+
+  .category-card p {
+    font-size: 0.85rem;
+  }
+}

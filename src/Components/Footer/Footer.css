@@ -26,6 +26,7 @@
 
 .footer_logo_container img {
   background: none !important;
+  height: 60px;
 }
 
 .footer_left p {
