@@ -13,12 +13,12 @@
 
 /* Scrollable row */
 .categories-scroll {
-  display: flex;
-  gap: 2rem;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  padding-bottom: 1rem;
-  justify-content: center;
+    display: flex;
+    gap: 2rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 1rem;
+    justify-content: flex-start;
 }
 
 .categories-scroll::-webkit-scrollbar {
@@ -78,7 +78,7 @@
 /* Responsive */
 @media (max-width: 1024px) {
   .categories-section {
-    padding: 3rem 5%;
+    /* padding: 3rem 5%; */
   }
 
   .category-card {
